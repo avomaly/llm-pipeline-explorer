@@ -1,0 +1,10 @@
+# Ignore Python backend on Vercel (frontend is deployed as Vite SPA)
+backend/
+stages/
+utils/
+app.py
+config.py
+requirements.txt
+.venv/
+__pycache__/
+*.py
