@@ -1,0 +1,15 @@
+# LLM Pipeline Explorer - Backend Dependencies
+# Free, runs locally on CPU, zero paid API required
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+torch>=2.1.0
+transformers>=4.37.0
+tokenizers>=0.15.0
+tiktoken>=0.6.0
+sentence-transformers>=2.3.0
+scikit-learn>=1.4.0
+umap-learn>=0.5.5
+plotly>=5.19.0
+pandas>=2.1.0
+numpy>=1.24.0
